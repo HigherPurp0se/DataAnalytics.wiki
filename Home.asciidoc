@@ -1,0 +1,98 @@
+Portfolio Project Rubric:
+
+	Meets Expectation	Approaches Expectation	Below Expectation	Limited Evidence
+Requirements	
+30 to 25 Points
+The Portfolio includes all of the required components, as specified in the assignment.
+24 to 19 Points
+The Portfolio includes most of the required components, as specified in the assignment.
+18 to 13 Points
+The Portfolio includes some of the required components, as specified in the assignment.
+12 to 7 Points
+The Portfolio includes few of the required components, as specified in the assignment.
+Content	
+40 to 33 Points
+Demonstrates strong or adequate knowledge of datasets and tools used; correctly represents knowledge from the readings and sources.
+32 to 25 Points
+Some significant but not major errors or omissions in demonstration of knowledge.
+24 to 17 Points
+Major errors or omissions in demonstration of knowledge.
+16 to 9 Points
+Fails to demonstrate knowledge of the materials.
+Problem Solving	
+50 to 41 Points
+Demonstrates strong or adequate thought and insight in problem solving regarding the research question(s) addressed.
+40 to 31 Points
+Some significant but not major errors or omissions in problem solving.
+30 to 21 Points
+Major errors or omissions in problem solving.
+20 to 11 Points
+Fails to demonstrate problem solving.
+Analysis	
+50 to 41 Points
+Provides strong or adequate thought, insight, and analysis of concepts and applications regarding planning and building a system for storing, querying, or otherwise managing the data.
+40 to 31 Points
+Some significant but not major errors or omissions in thought, insight, and analysis.
+30 to 21 Points
+Major errors or omissions in thought, insight, and analysis.
+20 to 11 Points
+Fails to demonstrate thought, insight, and analysis.
+Presentation	
+60 to 49 Points
+The multimedia visualization selected was highly effective as a presentation tool and appropriately addressed the target audience.
+48 to 37 Points
+Some significant but not major errors or omissions in selection, application or audience of multimedia presentation.
+36 to 25 Points
+Major errors or omissions in selection, application or audience of multimedia presentation.
+24 to 13 Points
+The multimedia selected was totally ineffective as a presentation tool and not targeted at the specified audience.
+Sources	
+15 to 13 Points
+Cites and integrates at least four credible sources.
+12 to 10 Points
+Cites and integrates three credible sources.
+9 to 7 Points
+Cites and integrates two credible sources.
+6 to 4 Points
+Cites and integrates no credible sources.
+Application of Source Material	
+15 to 13 Points
+Sources well or adequately chosen to provide substance and perspectives on the issue; knowledge from the course linked properly to source material.
+12 to 10 Points
+Some significant but not major problems with selection and linkage of sources.
+9 to 7 Points
+Major problems with selection and linkage of sources.
+6 to 4 Points
+Source selection is seriously flawed; no linkage to knowledge from the course.
+Mechanics and Writing
+Meets Expectation	Approaches Expectation	Below Expectation	Limited Evidence
+Organization	
+30 to 25 Points
+Project is clearly organized, well written, and in proper essay format including an introduction, body, and conclusion. Conforms to project requirements.
+24 to 19 Points
+Small number of significant but not major flaws in organization and writing; is in proper essay format. In a minor way does not conform to project requirements.
+18 to 13 Points
+Major problems in organization and writing; does not completely follow proper essay format. In a significant way does not conform to project requirements.
+12 to 7 Points
+Project is not well organized or well written and is not in proper essay format. Does not conform to project requirements.
+Grammar and Style	
+30 to 25 Points
+Strong sentence and paragraph structure; few or no minor errors in grammar and spelling; appropriate writing style; clear and concise with no unsupported comments.
+24 to 19 Points
+Small number of significant but not major errors in grammar and spelling; generally appropriate writing.
+18 to 13 Points
+Inconsistent to inadequate sentence and paragraph development; work needed on grammar and spelling; does not meet program expectations.
+12 to 7 Points
+Poor quality; unacceptable in terms of grammar and/or spelling; inappropriate writing style that interferes with clarity.
+Demonstrates proper use of APA style	
+10 to 9 Points
+Project contains proper APA formatting, according to the CSU-Global Guide to Writing & APA Requirements, with no more than one significant error.
+8 to 7 Points
+Few errors in APA formatting, according to the CSU-Global Guide to Writing & APA Requirements, with no more than two to three significant errors.
+6 to 5 Points
+Significant errors in APA formatting, according to the CSU-Global Guide to Writing & APA Requirements, with four to five significant errors.
+4 to 3 Points
+Numerous errors in APA formatting, according to the CSU-Global Guide to Writing & APA Requirements, with more than five significant errors.
+Max Points for Content, Research, and Analysis	260
+Max Points for Mechanics and Writing	70
+Total Points Possible	330
